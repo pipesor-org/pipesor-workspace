@@ -35,9 +35,9 @@
         "policy"
       ]
     },
-    "pipesor-docs": {
-      "path": "../pipesor-docs",
-      "url": "https://github.com/pipesor-org/pipesor-docs.git",
+    "pipesor-architecture": {
+      "path": "../pipesor-architecture",
+      "url": "https://github.com/pipesor-org/pipesor-architecture.git",
       "tags": [
         "docs"
       ]
