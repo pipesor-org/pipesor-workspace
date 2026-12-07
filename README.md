@@ -9,7 +9,7 @@ compatible release across services.
 ## Current scope
 
 The inventory covers `pipesor-frontend`, `pipesor-iac`, `pipesor-landing`,
-`pipesor-docs`, `pipesor-ci`, `pipesor-validation-scenarios`, `.github` and the
+`pipesor-architecture`, `pipesor-ci`, `pipesor-validation-scenarios`, `.github` and the
 explicitly enrolled repositories under
 `services/`: `pipesor-evidence-correlation-engine`,
 `pipesor-ingestion-normalization-service`, `pipesor-log-event-service`,
@@ -21,7 +21,7 @@ they can be inspected or synchronized; directory discovery is not automatic.
 ## Requirements and setup
 
 Place this checkout beside `pipesor-frontend`, `pipesor-iac`, `pipesor-landing`,
-`pipesor-docs`, `pipesor-ci`, `pipesor-validation-scenarios`, `.github`, and `services/`. Install Python 3.10+, Git and GitHub CLI.
+`pipesor-architecture`, `pipesor-ci`, `pipesor-validation-scenarios`, `.github`, and `services/`. Install Python 3.10+, Git and GitHub CLI.
 Authenticate with `gh auth login` using an account with access to the private repos.
 Use [Mani 0.32.1](https://github.com/alajmo/mani/releases/tag/v0.32.1)
 when you need to clone missing inventory repositories or run Mani tasks. If
